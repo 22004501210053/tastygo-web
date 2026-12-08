@@ -1,4 +1,4 @@
-name: FitPulse CI
+name: TastyGo CI
 
 on:
   push:
